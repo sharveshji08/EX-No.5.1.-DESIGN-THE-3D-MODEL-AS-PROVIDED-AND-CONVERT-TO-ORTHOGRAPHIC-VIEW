@@ -20,13 +20,15 @@ To create orthographic view of given 3D model
 
 4. Use Extrude and Revolve options to convert the 2D sketch into a 3D model and save the design.
   
-5. <img width="1013" height="713" alt="Screenshot 2026-12-06 173057" src="https://github.com/user-attachments/assets/822875db-06e4-458e-87f6-c0dbee893d0e" />
+5. <img width="1555" height="822" alt="Screenshot 2026-12-06 172904" src="https://github.com/user-attachments/assets/54ed68a1-dba8-4004-bb30-6cf09a03c818" />
+
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
 ## OUTPUT
-<img width="1555" height="822" alt="Screenshot 2026-12-06 172904" src="https://github.com/user-attachments/assets/15d32acc-c791-4c24-a75b-644e16a964b6" />
+
+<img width="1013" height="713" alt="Screenshot 2026-12-06 173057" src="https://github.com/user-attachments/assets/6b2ba845-5359-489c-bf99-6f5119c24220" />
 
 
 ## RESULT:
