@@ -12,30 +12,21 @@ To create orthographic view of given 3D model
 
 ## PROCEDURE:
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+1. Open Fusion 360, select File > New Design and choose the required sketch plane.
 
-### STEP-2:
-Select sketch option and choose create sketch
+2. Create the given 2D sketch using Line, Circle, Arc, Rectangle and Polygon tools.
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+3. Modify the sketch using Trim, Mirror, Move and Cut tools. Check dimensions using Inspect and click Finish Sketch.
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
-
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+4. Use Extrude and Revolve options to convert the 2D sketch into a 3D model and save the design.
+  
+5. <img width="1013" height="713" alt="Screenshot 2026-12-06 173057" src="https://github.com/user-attachments/assets/822875db-06e4-458e-87f6-c0dbee893d0e" />
 
 ## INPUT
 ![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
 
 ## OUTPUT
+<img width="1555" height="822" alt="Screenshot 2026-12-06 172904" src="https://github.com/user-attachments/assets/15d32acc-c791-4c24-a75b-644e16a964b6" />
 
 
 ## RESULT:
